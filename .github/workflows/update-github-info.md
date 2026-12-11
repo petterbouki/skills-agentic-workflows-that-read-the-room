@@ -15,6 +15,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[Mona] "
@@ -34,8 +35,9 @@ Fetch these official sources:
 
 - `https://github.blog/latest/`
 - `https://github.blog/changelog/`
+- `https://awesome-copilot.github.com/workflows/`
 
-Review the current `site/content/github-info.md` and update it with concise, practical GitHub guidance based on recent GitHub Blog and GitHub Changelog content. Mention the source whenever a change comes from either source. Preserve the existing structure and editorial angle unless a change clearly improves it.
+Review the current `site/content/github-info.md` and update it with concise, practical GitHub guidance based on recent GitHub Blog, GitHub Changelog, and Awesome Copilot workflows content. Mention the source whenever a change comes from any of these sources. Preserve the existing structure and editorial angle unless a change clearly improves it.
 
 Use `safe-outputs` with `create-pull-request` to open a pull request for Mona to review. Do not write directly to `main`. Limit changes to `site/content/github-info.md`.
 
